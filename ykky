@@ -1,0 +1,5 @@
+importturtle
+screen = turtle.screen()
+screen.setup(width=600,height=600
+turtle.mode(¨logo¨)
+turtle.showturtle()
